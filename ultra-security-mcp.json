@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "ultra-security": {
+      "command": "python3",
+      "args": [
+        "/home/laster/Desktop/Graduation_project/ultra_security_mcp.py",
+        "--server",
+        "http://127.0.0.1:8891"
+      ],
+      "description": "Ultra Security — AI-driven penetration testing MCP server",
+      "timeout": 300,
+      "disabled": false
+    }
+  }
+}
